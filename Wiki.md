@@ -1,0 +1,1 @@
+World object - object, that placed in the world in the fixated place(ex. tree, shop, house)
